@@ -1,0 +1,9 @@
+Aaron,32,7,1.00
+Aaron,33,6,1.17
+Aaron,54,7,1.00
+Aaron,77,6,1.17
+Aliyah,38,6,1.17
+Aliyah,98,6,1.17
+Aliyah,53,6,1.17
+Aliyah,22,6,1.17
+Aaron,20,2,3.50
